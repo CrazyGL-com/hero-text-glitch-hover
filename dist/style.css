@@ -1,0 +1,5 @@
+crazygl-hero[data-crazygl="text-glitch-hover"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="text-glitch-hover"] .crazygl-tgh-wrap { text-align: center; line-height: 1; letter-spacing: -0.04em; cursor: pointer; }
+crazygl-hero[data-crazygl="text-glitch-hover"] .crazygl-tgh-stack { position: relative; display: inline-block; }
+crazygl-hero[data-crazygl="text-glitch-hover"] .crazygl-tgh-base, crazygl-hero[data-crazygl="text-glitch-hover"] .crazygl-tgh-layer { display: inline-block; }
+crazygl-hero[data-crazygl="text-glitch-hover"] .crazygl-tgh-layer { position: absolute; left: 0; right: 0; top: 0; mix-blend-mode: screen; will-change: transform; transition: transform 60ms ease; }
